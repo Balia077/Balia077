@@ -1,236 +1,254 @@
 
-<!-- ================================================== -->
-<!--                  BALARAM DAS                       -->
-<!-- ================================================== -->
+<!-- =====================================================
+     BALARAM DAS | GITHUB PROFILE
+     Midnight Blue × Electric Blue
+====================================================== -->
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/OPEN_TO_BUILDING-7AA2F7?style=flat-square" />
+<img src="https://img.shields.io/badge/OPEN_TO_BUILDING-7AA2F7?style=flat-square&labelColor=161B22"/>
+
+<br/><br/>
 
 # Balaram Das
 
-### Full Stack Developer · GenAI & Agentic AI Enthusiast
+### Full Stack Developer · GenAI Enthusiast
 
-*Turning ideas into products, and curiosity into code.*
-
-I build modern web applications, explore intelligent AI systems,  
-and enjoy solving problems through technology.
+Building modern applications and exploring intelligent technologies.
 
 <br/>
 
 <a href="https://github.com/Balia077">
-  <img src="https://img.shields.io/badge/GitHub-Balia077-161B22?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:balaram894@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's%20Connect-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+<img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 <a href="https://www.leetcode.com/balaram7377">
-  <img src="https://img.shields.io/badge/LeetCode-balaram7377-161B22?style=for-the-badge&logo=leetcode" />
+<img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Balia077&style=flat-square&color=7AA2F7&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Balia077&style=flat-square&color=7AA2F7&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 🧑‍💻 A Little About Me
+## About Me
 
-Hey! I'm **Balaram**, a developer from India who loves building things for the web.
+<div align="center">
 
-I'm passionate about creating useful digital experiences, understanding how systems work behind the scenes, and exploring how AI can make applications smarter.
+I'm **Balaram Das**, a Full Stack Developer from India 🇮🇳
+
+Passionate about building useful web applications, solving problems,  
+and exploring the intersection of software engineering and AI.
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### ⚡ What I Do
+### 💻 The Developer
 
-- Build full-stack web applications.
-- Develop responsive user interfaces.
-- Work with backend APIs and databases.
-- Explore AI-powered applications.
-- Solve DSA problems.
+Creating modern interfaces and reliable backend systems with a focus on functionality and user experience.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### 🎯 What I'm Exploring
+### 🤖 The Explorer
 
-- Generative AI
-- Agentic AI
-- AI Agents & Automation
-- Advanced Backend Development
-- Software Engineering
+Exploring Generative AI, Agentic AI, automation, and new ways to build intelligent applications.
 
 </td>
 </tr>
 </table>
 
-### 💻 Developer Snapshot
+<div align="center">
 
-```javascript
-const developer = {
-  name: "Balaram Das",
-  username: "Balia077",
-  role: "Full Stack Developer",
-  location: "India 🇮🇳",
+*Learn deeply. Build consistently. Evolve continuously.*
 
-  building: "EggDrive",
-
-  learning: [
-    "Generative AI",
-    "Agentic AI"
-  ],
-
-  favoriteStack: [
-    "React",
-    "TypeScript",
-    "Node.js",
-    "MongoDB"
-  ],
-
-  mindset: "Always learning. Always building."
-};
-```
-
-**My philosophy:** Don't just learn technologies. Build something meaningful with them.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp" alt="JavaScript, TypeScript, C++"/>
-</p>
-
-### 🎨 Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind" alt="Frontend technologies"/>
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies"/>
-</p>
-
-### 🗄️ Databases & Services
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,appwrite" alt="Databases and services"/>
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode,figma,jest" alt="Development tools"/>
-</p>
-
-### 🤖 Currently Exploring
-
-<p>
-  <img src="https://img.shields.io/badge/Generative%20AI-Exploring-8B5CF6?style=for-the-badge&logo=google-gemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Agentic%20AI-Learning-6366F1?style=for-the-badge"/>
-</p>
-
----
-
-## 🚀 Featured Projects
+## Developer Snapshot
 
 <div align="center">
 
-*Some things I've built and am currently building.*
+<table>
+<tr>
+<td width="33%" align="center">
+
+**THE BUILDER**
+
+Turning ideas into  
+real-world products.
+
+</td>
+<td width="33%" align="center">
+
+**THE EXPLORER**
+
+Discovering AI and  
+emerging technologies.
+
+</td>
+<td width="33%" align="center">
+
+**THE PROBLEM SOLVER**
+
+Strengthening logic  
+through C++ and DSA.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ROLE-FULL_STACK_DEVELOPER-161B22?style=flat-square"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA_🇮🇳-161B22?style=flat-square"/>
+<img src="https://img.shields.io/badge/BUILDING-EGGDRIVE-161B22?style=flat-square"/>
+<img src="https://img.shields.io/badge/EXPLORING-AGENTIC_AI-6366F1?style=flat-square"/>
+
+</div>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,cpp"/>
+
+<br/><br/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind"/>
+
+<br/><br/>
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+
+<br/><br/>
+
+### Databases & Services
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,appwrite"/>
+
+<br/><br/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode,figma,jest"/>
+
+<br/><br/>
+
+### Currently Exploring
+
+<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge&logo=google-gemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Agentic_AI-6366F1?style=for-the-badge"/>
+
+</div>
+
+---
+
+## Featured Projects
+
+<div align="center">
+
+*Things I've built, ideas I've explored, and products in progress.*
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🥗 FoodSensei
 
-An AI-powered food recommendation and nutrition platform.
+**Eat smarter. Live healthier.**
 
-**Features**
-- AI-powered food recommendations
-- Food macro and calorie analysis
-- Barcode and food search
-- Personalized meal planning
-- Nutrition insights
+An AI-powered nutrition and food recommendation platform that helps users make healthier food choices.
 
-**Tech Stack**
+<br/>
 
-`React` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Gemini AI`
+`React` `Tailwind CSS` `Node.js`  
+`Express` `MongoDB` `Gemini AI`
 
 <br/>
 
 <a href="https://github.com/Balia077/FoodSensei">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE-161B22?style=for-the-badge&logo=github"/>
 </a>
+
 <a href="https://food-sensei.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-00CD6E?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-00CD6E?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🚗 EggDrive
 
-A project currently under development.
+**Something new is taking shape.**
 
-Explore the repository to see its implementation and development updates.
+A project currently under development, exploring new concepts and turning another idea into a working product.
 
-**Repository**
+<br/><br/>
 
-`egg-drive`
+`Development in Progress`
 
 <br/><br/>
 
 <a href="https://github.com/Balia077/egg-drive">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE-161B22?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🎵 Spotify Clone Backend
 
-A backend-focused Spotify clone project.
+**Exploring backend engineering.**
 
-Explore the source code and implementation.
+A backend-focused Spotify clone project exploring server-side development and application architecture.
 
-**Repository**
+<br/>
 
-`Spotify-Clone-Backend`
+`Backend Development` `APIs`  
+`Server Architecture`
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/Balia077/Spotify-Clone-Backend">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE-161B22?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 💡 More Projects
+### ✦ More Experiments
 
-I enjoy experimenting with new technologies and building projects to improve my engineering skills.
+**Always building something new.**
 
-Explore my other repositories.
+Exploring technologies, experimenting with ideas, and creating projects to improve my engineering skills.
 
 <br/><br/>
 
 <a href="https://github.com/Balia077?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-7AA2F7?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-7AA2F7?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -239,98 +257,82 @@ Explore my other repositories.
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
-### Profile Overview
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Balia077&theme=tokyonight" alt="GitHub profile overview"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Balia077&theme=tokyonight" width="100%" alt="GitHub profile overview"/>
+<br/><br/>
 
-<br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Balia077&theme=tokyonight" alt="GitHub statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Balia077&theme=tokyonight" alt="Most used languages"/>
 
-### GitHub Statistics
+<br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Balia077&theme=tokyonight" width="49%" alt="GitHub statistics"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Balia077&theme=tokyonight" width="49%" alt="Most used languages"/>
-
-<br/>
-
-### Coding Activity
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Balia077&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive time"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Balia077&theme=tokyonight&utcOffset=5.5" alt="Productive time"/>
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+## Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Balia077&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Balia077&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Balia077&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Balia077&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## GitHub Achievements
 
 <div align="center">
+
+### Every commit tells a story.
 
 <a href="https://github.com/Balia077?tab=achievements">
-
-  <img src="https://img.shields.io/badge/VIEW%20MY%20GITHUB%20ACHIEVEMENTS-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements"/>
-
+<img src="https://img.shields.io/badge/EXPLORE_MY_ACHIEVEMENTS-7AA2F7?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-*Check out my actual GitHub achievements and milestones.*
+*Milestones, contributions, and everything in between.*
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-I'm always open to connecting with developers, collaborating on interesting projects, and exploring new technologies.
+## Let's Connect
+
+Always open to interesting ideas, collaborations, and conversations.
 
 <br/>
 
 <a href="mailto:balaram894@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://instagram.com/ig.joyboy.56">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://www.leetcode.com/balaram7377">
-  <img src="https://img.shields.io/badge/LeetCode-Find%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/Balia077">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-### 💙 Thanks for visiting my profile!
-
-**Keep Building. Keep Learning. Keep Growing.**
-
-<br/>
-
-<sub>Made with curiosity and lots of code. 💙</sub>
+<a href="https://www.leetcode.com/balaram7377">
+<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://instagram.com/ig.joyboy.56">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
 </div>
